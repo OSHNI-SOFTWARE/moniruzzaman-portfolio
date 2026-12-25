@@ -6,7 +6,7 @@ A modern, dark-themed personal portfolio website for **Md. Moniruzzaman**, a Sof
 
 The site is hosted with GitHub Pages:
 
-**https://sobuj134.github.io/portfolio**
+**https://oshni-software.github.io/moniruzzaman-portfolio/**
 
 ## ✨ Features
 
